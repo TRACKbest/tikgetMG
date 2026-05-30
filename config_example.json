@@ -1,0 +1,12 @@
+{
+  "last_download_folder": "C:\\Users\\YourUsername\\Desktop\\TikTokDownloads",
+  "last_browsing_path": "C:\\Users\\YourUsername\\Desktop",
+  "last_download_option": "Single Video/Image Download",
+  "enable_download_logs": true,
+  "enable_json_logs": false,
+  "custom_browser_path": "",
+  "first_run": false,
+  "groq_api_key": "your_groq_api_key_here",
+  "enable_groq_captions": false,
+  "preferred_language": "auto"
+}
